@@ -1,0 +1,53 @@
+{
+  "name": "korean-business-leads",
+  "version": "1.0.0",
+  "description": "마케팅 채널·휴대폰·이메일을 가진 사업자를 조건으로 찾는 Node.js 라이브러리 | Find Korean businesses that have marketing channels, mobile numbers or email addresses.",
+  "keywords": [
+    "korean",
+    "korea",
+    "business-leads",
+    "sales-leads",
+    "b2b-marketing",
+    "lead-generation",
+    "영업리스트",
+    "사업자연락처",
+    "마케팅대상",
+    "이메일보유사업자",
+    "휴대폰보유사업자",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/biz_search_marketing?utm_source=npm&utm_medium=lib&utm_campaign=korean-business-leads",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-business-leads.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-business-leads/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
