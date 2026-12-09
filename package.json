@@ -1,6 +1,6 @@
 {
   "name": "korean-business-leads",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "마케팅 채널·휴대폰·이메일을 가진 사업자를 조건으로 찾는 Node.js 라이브러리 | Find Korean businesses that have marketing channels, mobile numbers or email addresses.",
   "keywords": [
     "korean",
